@@ -1,0 +1,8 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+__MACOSX/
+.DS_Store
+*.user
+*.suo
